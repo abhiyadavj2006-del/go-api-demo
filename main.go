@@ -11,5 +11,6 @@ func health(w http.ResponseWriter, r *http.Request) {
 }
 func main() {
 	http.HandleFunc("/health", health)
+	http.HandleFunc("/items", itemsHandler)
 	log.Fatal(http.ListenAndServe(":8080", nil))
 }
